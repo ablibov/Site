@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сайт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="idle">
+  <div id="stage" aria-live="polite"></div>
+
+  <div id="controls">
+    <button id="startBtn" type="button">Начать</button>
+
+    <label class="speed">
+      <span>Скорость</span>
+      <input id="speed" type="range" min="5" max="300" step="5" value="40">
+      <output id="speedOut">40 слов/мин</output>
+    </label>
+
+    <div id="counter">показано: <b id="count">0</b></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
